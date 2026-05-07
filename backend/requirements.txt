@@ -1,0 +1,11 @@
+fastapi==0.115.6
+python-multipart
+langchain-core
+langgraph
+langchain-chroma
+langchain-ollama
+langchain-openai
+langchain-text-splitters
+pydantic-settings==2.7.1
+pypdf
+uvicorn[standard]==0.34.0
